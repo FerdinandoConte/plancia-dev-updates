@@ -5,8 +5,8 @@ Plancia Dev, la versione di prova, usa solo dati finti.
 
 | Chi | Cosa riceve | Dove |
 |---|---|---|
-| Supabase (database, accessi, file e funzioni del server) | l'elenco dei membri, gli account e le loro sessioni; le segnalazioni di «Segnala un problema» e le loro schermate | Unione europea (Francoforte) |
-| PowerSync (sincronizzazione) | le copie delle tabelle che arrivano sui dispositivi (oggi l'elenco dei membri) | Unione europea |
+| Supabase (database, accessi, file e funzioni del server) | l'elenco dei membri, gli account e le loro sessioni; le segnalazioni di «Segnala un problema» e le loro schermate; i tuoi blocchi e il registro delle modifiche (30 giorni, mai i testi) | Unione europea (Francoforte) |
+| PowerSync (sincronizzazione) | le copie delle tabelle che arrivano sui dispositivi (oggi l'elenco dei membri e i tuoi blocchi) e le modifiche che i dispositivi mandano | Unione europea |
 | Google, accesso con Google | quando entri: nome, link alla foto ed email del tuo account Google | Google |
 | Google, Firebase Crashlytics (solo Android) | i rapporti di crash: tipo di errore e codici, versione dell'app e modello del telefono, mai testi; si spengono con «Invia i rapporti di crash» | fuori dall'UE, 90 giorni |
 | Cloudflare (pagine web e un controllo giornaliero del server) | le richieste delle pagine web (indirizzo IP e browser); nessun dato di Plancia | rete mondiale |
